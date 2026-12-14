@@ -1,0 +1,1 @@
+import{B as _y}from"./main-BVCKVMPS.js";var i=class r{transform(e){return new Intl.NumberFormat(`ar-EG`,{maximumFractionDigits:0}).format(e)+` ج.م`}static ɵfac=function(n){return new(n||r)};static ɵpipe=_y({name:`egp`,type:r,pure:!0})};export{i as t};
